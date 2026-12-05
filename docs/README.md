@@ -1,27 +1,38 @@
-# Documentation
+# Portfolio Site: documentation
 
-This folder documents the portfolio site in this repository. The site is a static page with browser scripts. Firebase adds login and content storage for the owner's editing mode.
+The Portfolio Site is a one-page portfolio in static HTML, CSS and vanilla JavaScript. The owner signs in with Firebase to edit the text, photo and cards in the browser. GitHub Pages publishes the repository root.
 
-Last reviewed: 2026-12-05.
+## The five pillars
 
-## What is in this folder
+| # | Pillar | What it answers | Start here |
+|---|--------|-----------------|------------|
+| 1 | Docs as Code | How these docs are written, reviewed and kept current | [01-docs-as-code](01-docs-as-code/README.md) |
+| 2 | arc42 | The whole architecture, in 12 standard sections | [02-arc42](02-arc42/README.md) |
+| 3 | C4 model | Architecture diagrams: context, containers, components, deployment | [03-c4-model](03-c4-model/README.md) |
+| 4 | ADR (MADR) | Why each significant technical decision was made | [04-adr](04-adr/README.md) |
+| 5 | RTM | Requirement, design, code and test, and the gaps | [05-rtm](05-rtm/README.md) |
 
-| Path | What it holds |
-|------|---------------|
-| [architecture/](architecture/README.md) | arc42 architecture documentation, one file per section (12 sections). |
-| [adr/](adr/README.md) | Architecture Decision Records: the decisions that shape the system, an index, and a blank template. |
-| [requirements/traceability-matrix.md](requirements/traceability-matrix.md) | Requirements traceability matrix: each requirement linked to its design, code, tests and status. |
+## Where to start
 
-Two existing notes sit at the repository root, outside this folder: [ARCHITECTURE.md](../ARCHITECTURE.md) and [CLAUDE.md](../CLAUDE.md). This set does not replace them.
+| You are... | Read |
+|------------|------|
+| New to the project | [arc42 §1 Introduction](02-arc42/01-introduction-and-goals.md), then [C4 Level 1](03-c4-model/01-system-context.md) and [Level 2](03-c4-model/02-container.md) |
+| About to change the code | [Docs as Code guide](01-docs-as-code/README.md) and [ADR index](04-adr/README.md) |
+| Reviewing or testing | [Traceability matrix](05-rtm/README.md) |
+| Running or deploying it | [arc42 §7 Deployment view](02-arc42/07-deployment-view.md) and [C4 deployment](03-c4-model/05-deployment.md) |
 
-## Docs as code
+## Other documentation
 
-- Docs live in this repository, next to the code they describe.
-- Docs are Markdown. Diagrams are Mermaid blocks, which GitHub renders.
-- A change that alters design, structure or requirements updates the docs in the same pull request as the code.
-- A new architectural decision gets a new ADR. Do not rewrite an accepted ADR. To change a decision, write a new ADR that supersedes it, and update the status of the old one.
-- Every new requirement gets a row in the traceability matrix.
-- Statements the code does not show directly are marked (inferred).
-- Docs never contain secrets, personal data or real contact details.
+These files are outside `docs/` and were not changed by this set. They are project notes at the repository root:
 
-ADRs 0001 to 0005 were reconstructed from the code on 2026-12-05. Each one is marked Backfilled.
+- [README.md](../README.md): the repository title and an architecture diagram.
+- [ARCHITECTURE.md](../ARCHITECTURE.md): the project's own architecture note.
+- [CLAUDE.md](../CLAUDE.md): working notes for AI coding assistants, with open items to verify for the build, test and rule sections.
+- [Instruction.md](../Instruction.md): a note about setting up the project docs.
+- Short notes on the code and components: `Firebase.md`, `GSAP.md`, `images.md`, `index.html.md`, `style.css.md`, and one `*.js.md` note for each of `app.js`, `auth.js`, `drag-drop.js`, `editor.js` and `firebase-config.js`.
+
+## Status
+
+| Generated | Commit | Scope |
+|-----------|--------|-------|
+| 2026-12-06 | `f56a519` | Whole repository. Migrated the earlier docs to the five-pillar layout, re-checked the facts against the code at this commit. |
